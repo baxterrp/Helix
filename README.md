@@ -64,7 +64,7 @@ Add (merge with any existing keys):
   "mcpServers": {
     "helix": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["C:\\Users\\Robert\\source\\repos\\Unity\\Robs_Health\\apps\\mcp-server\\dist\\index.js"]
+      "args": ["C:\\Users\\Robert\\source\\repos\\Helix\\apps\\mcp-server\\dist\\index.js"]
     }
   }
 }
